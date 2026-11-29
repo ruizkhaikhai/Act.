@@ -51,7 +51,6 @@ export default function AppProvider({ children }) {
     }, 1000);
   };
 
-  // Calculates the total number of products
   const totalItems = cart.reduce(
     (total, item) => total + item.quantity,
     0
