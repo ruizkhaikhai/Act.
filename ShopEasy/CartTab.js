@@ -12,7 +12,6 @@ import { AppContext } from './AppContext';
 
 export default function CartTab() {
 
-  // Accesses shared cart data and functions
   const { cart, removeFromCart, totalItems, saving } =
     useContext(AppContext);
 
