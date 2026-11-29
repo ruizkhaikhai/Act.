@@ -1,12 +1,14 @@
 import React from 'react';
 import { Text } from 'react-native';
 
+// Import NavigationContainer to manage navigation between screens
 import { NavigationContainer } from '@react-navigation/native';
 
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 
 import AppProvider from './AppContext';
 
+// Import the Shop and Cart screen components
 import ShopTab from './ShopTab';
 import CartTab from './CartTab';
 
