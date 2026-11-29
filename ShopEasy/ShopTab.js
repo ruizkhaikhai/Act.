@@ -97,6 +97,7 @@ const styles = StyleSheet.create({
     marginBottom: 10,
   },
 
+    // Styling for each product card
   productCard: {
     backgroundColor: '#FFFFFF',
     padding: 18,
@@ -106,25 +107,28 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     alignItems: 'center',
   },
-
+ // Styling for product names
   productName: {
     fontSize: 18,
     fontWeight: 'bold',
     color: '#222',
   },
 
+   // Styling for product prices
   price: {
     fontSize: 15,
     color: '#666',
     marginTop: 5,
   },
-
+  
+  // Styling for the Add to Cart button
   button: {
     backgroundColor: '#3867D6',
     padding: 10,
     borderRadius: 8,
   },
 
+    // Styling for the button text
   buttonText: {
     color: '#FFFFFF',
     fontWeight: 'bold',
