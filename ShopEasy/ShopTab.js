@@ -20,7 +20,6 @@ const products = [
 
 export default function ShopTab() {
 
-  // Accesses shared data using useContext
   const { addToCart, saving } = useContext(AppContext);
 
   return (
