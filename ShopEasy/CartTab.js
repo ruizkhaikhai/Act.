@@ -148,23 +148,27 @@ const styles = StyleSheet.create({
     marginTop: 5,
   },
 
+    // Styling for the product subtotal
   subtotal: {
     color: '#3867D6',
     marginTop: 5,
     fontWeight: 'bold',
   },
 
+   // Styling for the Remove button
   removeButton: {
     backgroundColor: '#E74C3C',
     padding: 10,
     borderRadius: 8,
   },
 
+   // Styling for the Remove button text
   buttonText: {
     color: '#FFFFFF',
     fontWeight: 'bold',
   },
 
+   // Styling for the total price container
   totalContainer: {
     backgroundColor: '#FFFFFF',
     padding: 18,
@@ -174,11 +178,13 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
   },
 
+   // Styling for the Total Price label
   totalLabel: {
     fontSize: 18,
     fontWeight: 'bold',
   },
-
+  
+// Styling for the calculated total price
   totalPrice: {
     fontSize: 20,
     fontWeight: 'bold',
